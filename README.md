@@ -13,7 +13,7 @@
 class Engineer:
     def __init__(self):
         self.role = "AI / Backend Engineer"
-        self.superpowers = ["VLMs", "LLMs", "RAG", "Scalable APIs"]
+        self.superpowers = ["VLMs", "LLMs", "Data Pipeline", "Scalable APIs"]
         self.currently = "Turning unstructured chaos into operating machine"
         self.debugging_method = "print() then pray 🙏"
 
@@ -40,8 +40,6 @@ class Engineer:
   <br>
   <img src="https://img.shields.io/badge/LLMs-6A1B9A?style=flat" />
   <img src="https://img.shields.io/badge/VLMs-6A1B9A?style=flat" />
-  <img src="https://img.shields.io/badge/RAG-6A1B9A?style=flat" />
-  <img src="https://img.shields.io/badge/Vector%20DBs-6A1B9A?style=flat" />
   <img src="https://img.shields.io/badge/Prompt%20Engineering-6A1B9A?style=flat" />
   <img src="https://img.shields.io/badge/RESTAPI-6A1B9A?style=flat" />
 </p>
