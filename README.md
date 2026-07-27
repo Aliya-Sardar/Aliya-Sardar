@@ -2,10 +2,6 @@
 <h3 align="center">AI Engineer · Curious Person · Python Backend Builder</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Talk is cheap. Show me the code. ~ Linus" alt="Typing SVG" />
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/Status-Shipping%20AI%20things-brightgreen?style=for-the-badge" />
 </p>
 
