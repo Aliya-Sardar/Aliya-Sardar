@@ -2,8 +2,7 @@
 <h3 align="center">AI Engineer · Curious Person · Python Backend Builder</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Backend+by+day%2C+LLM+whisperer+by+night;Python+%7C+Django+%7C+AI+%7C+RAG;
-  Talk is cheap. Show me the code. ~ Linus" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Talk is cheap. Show me the code. ~ Linus" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -58,15 +57,6 @@ class Engineer:
 <br>
 I've probably said "let me just refactor this real quick" and then disappeared for three days. 😅
 </details>
-
----
-
-### 📊 The Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=radical&hide_border=true" width="48%" />
-</p>
 
 ---
 
